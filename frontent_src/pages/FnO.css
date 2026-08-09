@@ -1,0 +1,22 @@
+.card{
+
+border-radius:15px;
+
+}
+
+
+.card h3{
+
+color:#198754;
+
+}
+
+
+.card p,
+.card li{
+
+font-size:16px;
+
+line-height:1.7;
+
+}

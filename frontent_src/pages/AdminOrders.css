@@ -1,0 +1,256 @@
+/* =========================================
+   TRADEX ADMIN ORDERS ONLY
+   Completely isolated CSS
+========================================= */
+
+.tx-admin-orders {
+    min-height: 100vh;
+    padding: 40px;
+    background: #020617;
+    color: #ffffff;
+}
+
+
+/* HEADER */
+
+.tx-admin-orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #111827;
+    padding: 28px;
+
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+.tx-admin-orders-header h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #ffffff;
+}
+
+.tx-admin-orders-header p {
+    margin: 8px 0 0;
+    color: #94a3b8;
+}
+
+.tx-admin-orders-live {
+    background: #064e3b;
+    color: #34d399;
+
+    padding: 12px 20px;
+    border-radius: 20px;
+
+    font-weight: 600;
+}
+
+
+/* SUMMARY */
+
+.tx-admin-orders-summary {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.tx-admin-orders-summary-card {
+    flex: 1;
+
+    background: #111827;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    border: 1px solid #1e293b;
+}
+
+.tx-admin-orders-summary-card h2 {
+    margin: 0;
+    font-size: 38px;
+    color: #ffffff;
+}
+
+.tx-admin-orders-summary-card span {
+    color: #94a3b8;
+}
+
+.tx-admin-orders-buy {
+    border-left: 5px solid #22c55e;
+}
+
+.tx-admin-orders-sell {
+    border-left: 5px solid #ef4444;
+}
+
+
+/* SEARCH */
+
+.tx-admin-orders-filter {
+    margin-bottom: 25px;
+}
+
+.tx-admin-orders-filter input {
+    width: 320px;
+
+    padding: 13px 18px;
+
+    border-radius: 10px;
+    border: 1px solid #334155;
+
+    background: #1e293b;
+    color: #ffffff;
+
+    outline: none;
+}
+
+.tx-admin-orders-filter input:focus {
+    border-color: #38bdf8;
+}
+
+.tx-admin-orders-filter input::placeholder {
+    color: #94a3b8;
+}
+
+
+/* GRID */
+
+.tx-admin-orders-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.tx-admin-order-card {
+    background: #111827;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 18px;
+
+    padding: 24px;
+
+    transition: 0.3s;
+}
+
+.tx-admin-order-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    background: #172554;
+}
+
+
+/* CARD HEADER */
+
+.tx-admin-order-card-top {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tx-admin-order-card-top h3 {
+    margin: 0;
+
+    color: #38bdf8;
+
+    font-size: 21px;
+}
+
+
+/* BUY / SELL */
+
+.tx-admin-order-buy,
+.tx-admin-order-sell {
+    padding: 6px 14px;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tx-admin-order-buy {
+    background: #14532d;
+    color: #4ade80;
+}
+
+.tx-admin-order-sell {
+    background: #7f1d1d;
+    color: #f87171;
+}
+
+
+/* DETAILS */
+
+.tx-admin-order-details {
+    margin-top: 20px;
+
+    color: #cbd5e1;
+}
+
+.tx-admin-order-details p {
+    margin: 12px 0;
+}
+
+.tx-admin-order-details b {
+    color: #ffffff;
+    margin-left: 5px;
+}
+
+
+/* FOOTER */
+
+.tx-admin-order-footer {
+    margin-top: 20px;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #334155;
+
+    color: #22c55e;
+
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .tx-admin-orders-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tx-admin-orders-summary {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .tx-admin-orders {
+        padding: 20px;
+    }
+
+    .tx-admin-orders-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .tx-admin-orders-filter input {
+        width: 100%;
+    }
+
+}

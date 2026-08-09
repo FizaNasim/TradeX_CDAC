@@ -1,0 +1,39 @@
+.market-card{
+background:#0f172a;
+border-radius:18px;
+padding:28px;
+text-align:center;
+transition:.35s;
+border:1px solid #1e293b;
+}
+
+.market-card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px rgba(39,227,106,.2);
+}
+
+.market-icon{
+font-size:40px;
+color:#22c55e;
+margin-bottom:15px;
+}
+
+.market-card h5{
+color:#94a3b8;
+}
+
+.market-card h3{
+color:white;
+margin:15px 0;
+font-weight:700;
+}
+
+.green{
+color:#22c55e;
+font-weight:700;
+}
+
+.red{
+color:#ef4444;
+font-weight:700;
+}

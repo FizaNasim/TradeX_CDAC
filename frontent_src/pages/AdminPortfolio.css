@@ -1,0 +1,816 @@
+.admin-portfolio-page {
+
+    min-height: 100vh;
+
+    padding: 40px;
+
+    background: #020617;
+
+    color: #f8fafc;
+
+}
+
+
+/* HEADER */
+
+.admin-portfolio-topbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 22px;
+
+    border: 1px solid #1e293b;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #111827
+    );
+
+}
+
+
+.admin-portfolio-eyebrow {
+
+    color: #64748b;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+}
+
+
+.admin-portfolio-topbar h1 {
+
+    margin: 8px 0 5px;
+
+    font-size: 32px;
+
+}
+
+
+.admin-portfolio-topbar p {
+
+    margin: 0;
+
+    color: #94a3b8;
+
+}
+
+
+.admin-portfolio-live {
+
+    padding: 11px 18px;
+
+    border-radius: 25px;
+
+    background: #052e16;
+
+    color: #4ade80;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+}
+
+
+.admin-portfolio-live span {
+
+    display: inline-block;
+
+    width: 8px;
+
+    height: 8px;
+
+    margin-right: 8px;
+
+    border-radius: 50%;
+
+    background: #22c55e;
+
+}
+
+
+/* METRICS */
+
+.admin-portfolio-metrics {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.admin-portfolio-metric {
+
+    padding: 23px;
+
+    min-height: 120px;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 18px;
+
+    background: #0f172a;
+
+}
+
+
+.admin-portfolio-metric span {
+
+    display: block;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+}
+
+
+.admin-portfolio-metric strong {
+
+    display: block;
+
+    margin: 11px 0 5px;
+
+    font-size: 25px;
+
+}
+
+
+.admin-portfolio-metric small {
+
+    color: #64748b;
+
+}
+
+
+.admin-portfolio-profit {
+
+    border-left: 4px solid #22c55e;
+
+}
+
+
+.admin-portfolio-profit strong {
+
+    color: #4ade80;
+
+}
+
+
+.admin-portfolio-loss {
+
+    border-left: 4px solid #ef4444;
+
+}
+
+
+.admin-portfolio-loss strong {
+
+    color: #f87171;
+
+}
+
+
+/* MARKET SECTION */
+
+.admin-portfolio-market-section {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.admin-portfolio-market-main {
+
+    padding: 27px;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 20px;
+
+    background: #0f172a;
+
+}
+
+
+.admin-portfolio-section-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 22px;
+
+}
+
+
+.admin-portfolio-section-title > div:first-child span {
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.admin-portfolio-section-title h2 {
+
+    margin: 6px 0 0;
+
+    font-size: 22px;
+
+}
+
+
+.admin-portfolio-market-tag {
+
+    padding: 6px 10px;
+
+    border-radius: 15px;
+
+    background: #052e16;
+
+    color: #4ade80;
+
+    font-size: 9px;
+
+    font-weight: bold;
+
+}
+
+
+.admin-portfolio-index-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 14px;
+
+}
+
+
+.admin-portfolio-index-card {
+
+    padding: 18px;
+
+    border-radius: 14px;
+
+    background: #111827;
+
+    border: 1px solid #1e293b;
+
+}
+
+
+.admin-portfolio-index-card div {
+
+    color: #94a3b8;
+
+    font-size: 12px;
+
+}
+
+
+.admin-portfolio-index-card strong {
+
+    display: block;
+
+    margin: 12px 0 4px;
+
+    color: #4ade80;
+
+    font-size: 22px;
+
+}
+
+
+.admin-portfolio-index-card span {
+
+    color: #22c55e;
+
+    font-size: 10px;
+
+}
+
+
+.admin-portfolio-index-negative strong {
+
+    color: #f87171;
+
+}
+
+
+.admin-portfolio-index-negative span {
+
+    color: #ef4444;
+
+}
+
+
+/* ANALYTICS */
+
+.admin-portfolio-analytics {
+
+    padding: 27px;
+
+    border-radius: 20px;
+
+    border: 1px solid #1e3a8a;
+
+    background: linear-gradient(
+        145deg,
+        #172554,
+        #0f172a
+    );
+
+}
+
+
+.admin-portfolio-analytics > span {
+
+    color: #60a5fa;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.admin-portfolio-analytics h2 {
+
+    margin: 8px 0 20px;
+
+    font-size: 21px;
+
+}
+
+
+.admin-portfolio-analytics-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid #1e3a5f;
+
+}
+
+
+.admin-portfolio-analytics-row span {
+
+    color: #94a3b8;
+
+    font-size: 12px;
+
+}
+
+
+.admin-portfolio-analytics-row strong {
+
+    font-size: 13px;
+
+}
+
+
+.admin-portfolio-open {
+
+    color: #4ade80;
+
+}
+
+
+/* HOLDINGS */
+
+.admin-portfolio-holdings {
+
+    padding: 28px;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 22px;
+
+    background: #0f172a;
+
+}
+
+
+.admin-portfolio-holdings-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 22px;
+
+}
+
+
+.admin-portfolio-holdings-header > div:first-child span {
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.admin-portfolio-holdings-header h2 {
+
+    margin: 6px 0 0;
+
+    font-size: 22px;
+
+}
+
+
+.admin-portfolio-holding-count {
+
+    padding: 8px 13px;
+
+    border-radius: 20px;
+
+    background: #1e293b;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+
+}
+
+
+/* HOLDING ROW */
+
+.admin-portfolio-holdings-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+
+.admin-portfolio-holding-row {
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr
+        1.4fr
+        .8fr
+        1fr
+        1fr
+        1fr;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 17px;
+
+    border: 1px solid #1e293b;
+
+    border-radius: 14px;
+
+    background: #111827;
+
+    transition: .2s;
+
+}
+
+
+.admin-portfolio-holding-row:hover {
+
+    border-color: #334155;
+
+    transform: translateY(-2px);
+
+}
+
+
+/* USER */
+
+.admin-portfolio-user {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+.admin-portfolio-user-icon {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 11px;
+
+    background: #172554;
+
+    color: #60a5fa;
+
+    font-weight: bold;
+
+}
+
+
+.admin-portfolio-user h3 {
+
+    margin: 0;
+
+    font-size: 14px;
+
+}
+
+
+.admin-portfolio-user span {
+
+    color: #64748b;
+
+    font-size: 10px;
+
+}
+
+
+/* STOCK */
+
+.admin-portfolio-stock strong {
+
+    display: block;
+
+    font-size: 13px;
+
+}
+
+
+.admin-portfolio-stock span {
+
+    color: #64748b;
+
+    font-size: 10px;
+
+}
+
+
+/* DATA */
+
+.admin-portfolio-data span {
+
+    display: block;
+
+    color: #64748b;
+
+    font-size: 9px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.admin-portfolio-data strong {
+
+    font-size: 13px;
+
+}
+
+
+/* PROFIT / LOSS */
+
+.admin-portfolio-result span {
+
+    display: block;
+
+    color: #64748b;
+
+    font-size: 9px;
+
+    margin-bottom: 5px;
+
+}
+
+
+.admin-portfolio-result strong {
+
+    font-size: 13px;
+
+}
+
+
+.admin-portfolio-result-profit strong {
+
+    color: #4ade80;
+
+}
+
+
+.admin-portfolio-result-loss strong {
+
+    color: #f87171;
+
+}
+
+
+/* EMPTY */
+
+.admin-portfolio-empty {
+
+    text-align: center;
+
+    padding: 60px;
+
+    color: #64748b;
+
+}
+
+
+.admin-portfolio-empty div {
+
+    font-size: 40px;
+
+}
+
+
+.admin-portfolio-empty h3 {
+
+    color: white;
+
+    margin: 12px 0 5px;
+
+}
+
+
+/* NOTE */
+
+.admin-portfolio-note {
+
+    display: flex;
+
+    gap: 14px;
+
+    margin-top: 22px;
+
+    padding: 18px;
+
+    border-radius: 15px;
+
+    border: 1px solid #1e3a5f;
+
+    background: #0b1220;
+
+}
+
+
+.admin-portfolio-note > div:first-child {
+
+    font-size: 22px;
+
+}
+
+
+.admin-portfolio-note h3 {
+
+    margin: 0 0 5px;
+
+    font-size: 14px;
+
+}
+
+
+.admin-portfolio-note p {
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 12px;
+
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+    .admin-portfolio-metrics {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .admin-portfolio-market-section {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .admin-portfolio-holding-row {
+
+        grid-template-columns:
+            1.5fr
+            1fr
+            1fr;
+
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .admin-portfolio-page {
+
+        padding: 20px;
+
+    }
+
+
+    .admin-portfolio-topbar {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+
+    }
+
+
+    .admin-portfolio-metrics {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .admin-portfolio-index-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .admin-portfolio-holding-row {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+}

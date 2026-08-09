@@ -1,0 +1,31 @@
+.trade-page{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+}
+
+.trade-card{
+    width:450px;
+    background:#1f2937;
+    border-radius:12px;
+    padding:30px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+.trade-card h2{
+    color:#fff;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.trade-card label{
+    color:#fff;
+    margin-bottom:6px;
+    display:block;
+}
+
+.trade-card .btn{
+    margin-top:15px;
+}

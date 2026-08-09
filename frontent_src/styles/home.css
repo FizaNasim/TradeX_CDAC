@@ -1,0 +1,117 @@
+.hero-section{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:80px 70px;
+
+}
+
+.hero-left{
+
+    width:55%;
+
+}
+
+.hero-tag{
+
+    color:#22C55E;
+
+    margin-bottom:20px;
+
+}
+
+.hero-left h1{
+
+    font-size:62px;
+
+    font-weight:bold;
+
+    line-height:75px;
+
+}
+
+.hero-left p{
+
+    margin-top:25px;
+
+    font-size:20px;
+
+    color:#CBD5E1;
+
+    line-height:34px;
+
+}
+
+.hero-buttons{
+
+    margin-top:35px;
+
+}
+
+.hero-right{
+
+    width:40%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.chart-card{
+
+    width:350px;
+
+    height:350px;
+
+    background:#1E293B;
+
+    border-radius:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 0 25px rgba(34,197,94,.25);
+
+    transition:.4s;
+
+}
+
+.chart-card:hover{
+
+    transform:translateY(-8px);
+
+}
+/* Stock Ticker */
+.ticker-container{
+    overflow:hidden;
+    background:#020617;
+    padding:12px 0;
+    white-space:nowrap;
+    margin-top:20px;
+}
+
+.ticker{
+    display:inline-block;
+    animation:tickerMove 25s linear infinite;
+}
+
+.ticker span{
+    color:#22C55E;
+    font-weight:600;
+    margin-right:60px;
+}
+
+@keyframes tickerMove{
+    from{transform:translateX(100%);}
+    to{transform:translateX(-100%);}
+}

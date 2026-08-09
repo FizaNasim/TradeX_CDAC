@@ -1,0 +1,37 @@
+.news-card{
+
+background:#0f172a;
+
+padding:25px;
+
+border-radius:18px;
+
+border:1px solid #1e293b;
+
+transition:.3s;
+
+height:100%;
+
+}
+
+.news-card:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 0 20px rgba(59,130,246,.25);
+
+}
+
+.news-card h5{
+
+color:white;
+
+line-height:30px;
+
+}
+
+.news-card small{
+
+color:#94a3b8;
+
+}

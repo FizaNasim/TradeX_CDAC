@@ -1,0 +1,27 @@
+.gainer-card{
+    background:#0f172a;
+    border:1px solid #1e293b;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.gainer-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px rgba(34,197,94,.25);
+}
+
+.gainer-card h5{
+    color:white;
+}
+
+.gainer-card h3{
+    color:#22c55e;
+    margin:15px 0;
+}
+
+.gainer-card p{
+    color:#22c55e;
+    font-weight:bold;
+}

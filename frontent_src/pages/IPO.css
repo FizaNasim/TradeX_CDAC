@@ -1,0 +1,27 @@
+.card{
+
+border-radius:15px;
+
+transition:.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-5px);
+
+}
+
+.card h3{
+
+font-weight:bold;
+
+}
+
+.badge{
+
+font-size:14px;
+
+padding:8px 15px;
+
+}
